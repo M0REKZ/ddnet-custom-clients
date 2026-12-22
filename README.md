@@ -15,6 +15,7 @@ Clients using this (sorted by implementation date):
 * [Duck/Infclass Client](https://pointer31.github.io/duckclient)
 * [Rushie Client](https://github.com/RushieClient/RushieClient-ddnet)
 * Ascend Client
+* [QmClient](https://github.com/wxj881027/QmClient) (0.6 Skin Color Method, opt-in)
 
 Other supported clients:
 * [Teeworlds Gamer](https://www.teeworlds.com/forum/viewtopic.php?id=12622)
